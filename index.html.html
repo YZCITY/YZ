@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YZ CFW — صفحة ترحيب</title>
+  <meta name="description" content="صفحة هبوط أنيقة لسيرفر YZ CFW مع روابط الانضمام والديسكورد" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--bg:url('https://i.postimg.cc/LX06xXw4/101010111.png');}
+    html,body{height:100%}
+    body{font-family:'Cairo', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif;}
+    .glass{backdrop-filter:saturate(140%) blur(10px); background:rgba(0,0,0,.35)}
+    .card{background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12)}
+  </style>
+</head>
+<body class="min-h-full text-white bg-neutral-950">
+  <header class="relative min-h-[88vh] flex items-center justify-center">
+    <div class="absolute inset-0 -z-10" style="background-image:var(--bg); background-size:cover; background-position:center;"></div>
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-black/30 via-black/50 to-black"></div>
+
+    <nav class="fixed top-0 inset-x-0 z-20 glass">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+        <a href="#home" class="text-xl font-black tracking-tight">YZ CFW</a>
+        <ul class="flex gap-4 text-sm">
+          <li><a class="hover:opacity-80" href="#about">من نحن</a></li>
+          <li><a class="hover:opacity-80" href="#rules">القوانين</a></li>
+          <li><a class="hover:opacity-80" href="#how">طريقة الدخول</a></li>
+          <li><a class="hover:opacity-80" href="#faq">الأسئلة</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div id="home" class="max-w-4xl mx-auto px-6 text-center">
+      <p class="uppercase tracking-widest text-xs text-white/80">FiveM | ROLEPLAY</p>
+      <h1 class="mt-4 text-4xl md:text-6xl font-black leading-tight">مرحباً بك في <span class="text-emerald-300">YZ CFW</span></h1>
+      <p class="mt-4 text-white/90 md:text-lg">أفضل تجربة رول بلاي داخل مجتمع محترم ونشيط — انضم الآن وابدأ مغامرتك!</p>
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <a id="joinServerBtn" href="https://cfx.re/join/ak6zdk" target="_blank" class="px-5 py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-black font-bold">دخول السيرفر</a>
+        <a id="discordBtn" href="https://discord.gg/yz1" target="_blank" class="px-5 py-3 rounded-2xl bg-white text-black hover:bg-neutral-200 font-bold">دخول الديسكورد</a>
+        <a href="#about" class="px-5 py-3 rounded-2xl border border-white/25 hover:bg-white/10">تعرف أكثر</a>
+      </div>
+      <div class="mt-6 text-sm text-white/80">
+        <span>IP: <code class="font-mono">cfx.re/join/ak6zdk</code></span>
+        <span class="mx-2">•</span>
+        <span>تحديثات يومية وفعاليات أسبوعية</span>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-extrabold">ليش تختار YZ CFW؟</h2>
+      <p class="mt-2 text-white/80 max-w-2xl">مجتمع متعاون، طاقم إداري محترف، ونظام لعب متطور يقدم لك أفضل تجربة رول بلاي ممكنة.</p>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-4">
+        <div class="card rounded-2xl p-5">
+          <h3 class="font-bold">أداء قوي</h3>
+          <p class="text-white/80 text-sm mt-2">سيرفر مُحسّن لتقليل اللاغ وتقديم تجربة سلسة لكل اللاعبين.</p>
+        </div>
+        <div class="card rounded-2xl p-5">
+          <h3 class="font-bold">فعاليات مستمرة</h3>
+          <p class="text-white/80 text-sm mt-2">فعاليات أسبوعية ومنافسات ترفيهية مميزة.</p>
+        </div>
+        <div class="card rounded-2xl p-5">
+          <h3 class="font-bold">دعم سريع</h3>
+          <p class="text-white/80 text-sm mt-2">فريق دعم متواجد دائماً لحل مشاكلك بسرعة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules" class="py-16 bg-white/5">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-extrabold">القوانين الأساسية</h2>
+      <ul class="mt-6 grid md:grid-cols-2 gap-3 text-sm leading-6 list-disc pr-6">
+        <li>احترام الجميع داخل وخارج الرول بلاي.</li>
+        <li>ممنوع استخدام الهكات أو الغليتشات.</li>
+        <li>التزام السيناريو وعدم الخروج عن الدور.</li>
+        <li>عدم استغلال الثغرات أو الأخطاء البرمجية.</li>
+        <li>استخدام الديسكورد للتذاكر والشكاوي.</li>
+        <li>أي مخالفة قد تؤدي إلى باند مؤقت أو دائم.</li>
+      </ul>
+      <p class="mt-4 text-xs text-white/70">* القوانين الكاملة في سيرفر الديسكورد.</p>
+    </div>
+  </section>
+
+  <section id="how" class="py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-extrabold">طريقة الدخول</h2>
+      <ol class="mt-6 grid md:grid-cols-3 gap-4 text-sm">
+        <li class="card rounded-2xl p-5">
+          <span class="block text-emerald-300 font-black text-xl">1</span>
+          <p class="mt-2">نزّل <a class="underline" href="https://fivem.net/" target="_blank" rel="noreferrer">FiveM</a> وثبّت اللعبة.</p>
+        </li>
+        <li class="card rounded-2xl p-5">
+          <span class="block text-emerald-300 font-black text-xl">2</span>
+          <p class="mt-2">ادخل الرابط <span class="font-mono">cfx.re/join/ak6zdk</span> أو اضغط على زر "دخول السيرفر".</p>
+        </li>
+        <li class="card rounded-2xl p-5">
+          <span class="block text-emerald-300 font-black text-xl">3</span>
+          <p class="mt-2">انضم إلى <a href="https://discord.gg/yz1" class="underline">ديسكورد السيرفر</a> للتقديم والتواصل.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="py-16 bg-white/5">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-extrabold">الأسئلة الشائعة</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-4">
+        <details class="card rounded-2xl p-5">
+          <summary class="cursor-pointer font-bold">هل يوجد تقديمات؟</summary>
+          <p class="mt-2 text-sm text-white/80">نعم، التقديمات متاحة في ديسكورد YZ CFW.</p>
+        </details>
+        <details class="card rounded-2xl p-5">
+          <summary class="cursor-pointer font-bold">كيف أتواصل مع الإدارة؟</summary>
+          <p class="mt-2 text-sm text-white/80">افتح تذكرة دعم في الديسكورد، وسيتواصل معك الفريق فوراً.</p>
+        </details>
+        <details class="card rounded-2xl p-5">
+          <summary class="cursor-pointer font-bold">هل يوجد وايبت؟</summary>
+          <p class="mt-2 text-sm text-white/80">حسب الضغط — تابع الإعلانات في ديسكورد.</p>
+        </details>
+        <details class="card rounded-2xl p-5">
+          <summary class="cursor-pointer font-bold">ما نوع الرول بلاي؟</summary>
+          <p class="mt-2 text-sm text-white/80">الرول بلاي متوسط إلى واقعي، التركيز على المتعة والاحترام.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-white/70 text-sm">© <span id="year"></span> YZ CFW. جميع الحقوق محفوظة.</p>
+      <div class="flex items-center gap-3 text-sm">
+        <a href="#rules" class="hover:opacity-80">القوانين</a>
+        <span class="opacity-40">•</span>
+        <a href="#faq" class="hover:opacity-80">الأسئلة</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
